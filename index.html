@@ -1090,11 +1090,11 @@
   </div>
 
   <div id="zonerPanel" class="view-block">
-    <p class="muted">Minuter per pulszon och månad, räknat sekund för sekund direkt ur Stravas rådata för varje löppass (273 pass, rättat 19 jul 2026) — inte Garmins förbestämda hrTimeInZone-buckets. Zongränserna nedan matchar uppmätt maxpuls 184 bpm (19 mar 2026, VO2max-pass — se flagga i Coaching-fliken).</p>
+    <p class="muted">Minuter per pulszon och månad för alla löppass sedan apr 2025 (358 pass), räknat direkt ur Stravas pulsdata (ca en mätpunkt per 25 s) med exakt samma zoner som i tabellen nedan: Zon 1 &lt;128, Zon 2 128–141, Zon 3 142–155, Zon 4 156–169, Zon 5 ≥170 bpm (pulsreservmetoden, vila 45, max 184). Omräknat 7 dec 2026 – tidigare blandade grafen gamla zongränser (t.o.m. jun-26) och Garmins klockzoner (jul–nov-26). Tre pass saknar pulsdata.</p>
     <div class="chart-wrap"><canvas id="zoneChart"></canvas></div>
 
     <h3>Zondefinitioner</h3>
-    <p class="muted" style="margin-top:-4px;">Uppdaterat 27 aug 2026: zonerna nedan använder pulsreservmetoden (Karvonen: vila 45, max <strong>184 bpm</strong>, bekräftad 19 mar 2026) istället för en enkel %maxpuls-beräkning — mer träffsäker för Erik eftersom hans ovanligt låga vilopuls ger ett stort pulsreserv-spann. Detta matchar även den vanliga "zon 2-träning"-konventionen och samma tabell som redan användes i träningsplanens tempoöversikt. <strong>OBS:</strong> stapeldiagrammet ovan (minuter per zon och månad) är ännu inte omräknat med dessa nya gränser — det visar fortfarande tid-i-zon baserat på de tidigare gränserna (Zon 1 &lt;110 / Zon 2 110–128 / Zon 3 129–146 / Zon 4 147–165 / Zon 5 &gt;165); en ny fullständig omräkning av alla historiska pass krävs för att synka grafen med tabellen nedan. <a class="navlink" data-tab="coaching" style="color:inherit; text-decoration:underline;">Se flagga om maxpuls i Coaching →</a></p>
+    <p class="muted" style="margin-top:-4px;">Uppdaterat 27 aug 2026: zonerna nedan använder pulsreservmetoden (Karvonen: vila 45, max <strong>184 bpm</strong>, bekräftad 19 mar 2026) istället för en enkel %maxpuls-beräkning — mer träffsäker för Erik eftersom hans ovanligt låga vilopuls ger ett stort pulsreserv-spann. Detta matchar även den vanliga "zon 2-träning"-konventionen och samma tabell som redan användes i träningsplanens tempoöversikt. Stapeldiagrammet ovan använder samma gränser (omräknat 7 dec 2026). <a class="navlink" data-tab="coaching" style="color:inherit; text-decoration:underline;">Se flagga om maxpuls i Coaching →</a></p>
     <table>
       <thead><tr><th>Zon</th><th>Puls (bpm)</th><th>% pulsreserv</th><th>Motsvarar</th></tr></thead>
       <tbody>
@@ -1695,12 +1695,26 @@ const vo2History = [
 ];
 
 const zoneHistory = [
-  {m:'2025-04', z:[42,280,405,280,3]}, {m:'2025-05', z:[76,466,371,261,16]}, {m:'2025-06', z:[11,80,58,23,0]},
-  {m:'2025-07', z:[25,371,216,41,2]}, {m:'2025-08', z:[42,248,230,202,4]}, {m:'2025-09', z:[37,352,284,171,4]},
-  {m:'2025-10', z:[55,440,371,66,0]}, {m:'2025-11', z:[86,841,452,126,0]}, {m:'2025-12', z:[50,526,389,164,2]},
-  {m:'2026-01', z:[23,291,554,334,16]}, {m:'2026-02', z:[17,121,715,503,24]}, {m:'2026-03', z:[25,165,686,407,111]},
-  {m:'2026-04', z:[27,92,552,501,58]}, {m:'2026-05', z:[44,146,632,618,73]}, {m:'2026-06', z:[14,71,296,125,16]},
-  {m:'2026-07', z:[8,50,403,491,115]}, {m:'2026-08', z:[12,48,599,529,176]}, {m:'2026-09', z:[7,35,345,302,136]}, {m:'2026-10', z:[1,67,68,103,9]}, {m:'2026-11', z:[8,29,683,278,9]},
+  {m:'2025-04', z:[306,244,387,48,0]},
+  {m:'2025-05', z:[505,241,285,97,1]},
+  {m:'2025-06', z:[87,52,25,8,0]},
+  {m:'2025-07', z:[359,168,53,14,0]},
+  {m:'2025-08', z:[276,151,209,80,0]},
+  {m:'2025-09', z:[366,215,202,46,0]},
+  {m:'2025-10', z:[463,318,136,4,0]},
+  {m:'2025-11', z:[854,378,174,42,0]},
+  {m:'2025-12', z:[546,266,240,58,0]},
+  {m:'2026-01', z:[286,450,313,165,2]},
+  {m:'2026-02', z:[121,492,527,231,4]},
+  {m:'2026-03', z:[154,445,475,213,55]},
+  {m:'2026-04', z:[102,375,448,223,20]},
+  {m:'2026-05', z:[162,387,576,309,20]},
+  {m:'2026-06', z:[76,211,173,44,3]},
+  {m:'2026-07', z:[158,452,334,137,6]},
+  {m:'2026-08', z:[109,577,441,264,10]},
+  {m:'2026-09', z:[74,346,243,164,16]},
+  {m:'2026-10', z:[66,54,43,85,2]},
+  {m:'2026-11', z:[54,563,335,67,0]},
 ];
 
 // Tempo (min/km, decimalt) och puls per passtyp, vecka för vecka sedan blockstart (6 jul 2026).
