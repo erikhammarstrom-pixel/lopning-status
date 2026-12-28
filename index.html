@@ -299,8 +299,8 @@
     <thead><tr><th>Fas</th><th>Veckor</th><th>Fokus</th><th>Volym (km/v)</th><th>Kontrollpunkt</th></tr></thead>
     <tbody>
       <tr><td>A. Återstart</td><td>v.49–52 (30 nov–27 dec)</td><td>Bygga tillbaka basen efter hösten, första trösklarna, pulsen styr</td><td>62 → 72 → 72 → 57 (vila)</td><td>Klar – vilopuls ~45, VO2max 55,3</td></tr>
-      <tr><td>B. Bas + volym</td><td>v.53–3 (28 dec–24 jan)</td><td>Två trösklar/v (volym i ett pass, fart i det andra), progressiva långpass, TSM-söndagar</td><td>72–76, vila v.2 (~58)</td><td>Slutet av jan: tröskel 4:00–4:05 på ≤155, lugnt ~5:00 @135</td></tr>
-      <tr><td>C. Maratonspecifik</td><td>v.4–10 (25 jan–14 mar)</td><td>MP-delar i långpassen (8 → 14 km), en tröskel/v, skidresa v.8, formtest v.10</td><td>78–80, vila v.5 och v.8</td><td>Feb: 28–30 km med 10–12 km @4:15 på ≤150. Mars-test: &lt;1:24 → 2:57, ~1:25 → 3:00, ≥1:27 → 3:03–3:05</td></tr>
+      <tr><td>B. Bas + volym</td><td>v.53–3 (28 dec–24 jan)</td><td>Två trösklar/v (volym i ett pass, fart i det andra), progressiva långpass, TSM-söndagar</td><td>72–76, vila v.3 (~58)</td><td>v.4: tröskel 4:00–4:05 på ≤155, lugnt ~5:00 @135</td></tr>
+      <tr><td>C. Maratonspecifik</td><td>v.4–10 (25 jan–14 mar)</td><td>MP-delar i långpassen (8 → 14 km), en tröskel/v, skidresa v.8, formtest v.10</td><td>76–82, vila v.8 (skidresa)</td><td>Feb: 28–30 km med 10–12 km @4:15 på ≤150. Mars-test: &lt;1:24 → 2:57, ~1:25 → 3:00, ≥1:27 → 3:03–3:05</td></tr>
       <tr><td>D. Topp</td><td>v.11–12 (15–28 mar)</td><td>Längsta MP-långpasset (16–18 km MP), en tröskel/v</td><td>82 → 78</td><td>MP-delar @4:12–4:15 utan drift</td></tr>
       <tr><td>E. Taper + lopp</td><td>v.13–14 (29 mar–11 apr)</td><td>Sänkt volym, korta MP-inslag, behåll fart</td><td>62 → ~40 + lopp</td><td>Hannover 11 apr</td></tr>
     </tbody>
@@ -314,7 +314,7 @@
     <tbody id="hannoverOverviewTbody"></tbody>
   </table>
   </div>
-  <p class="muted">Viloveckor (grå): volym −20–25 %, kortare långpass, ett kort tröskelpass. Volym och långpass justeras efter hur kroppen svarar – veckoavstämningarna uppdaterar schemat.</p>
+  <p class="muted">Viloveckor (grå) var fjärde vecka (3:1): v.52, v.3 och v.8 (skidresan) – volym −20–25 %, kortare långpass, ett kort tröskelpass. Kommer tidigare om signalerna säger det. Volym och långpass justeras efter hur kroppen svarar – veckoavstämningarna uppdaterar schemat.</p>
 
   <h3>Detaljerat veckoschema – Hannover-blocket</h3>
   <div class="flex" style="margin-bottom:10px;">
@@ -346,7 +346,7 @@
     <li>Pulsen styr farten på trösklarna: repslut ≤154 → +3–5 s/km, 155–158 → +2–3, 159–163 håll, &gt;163 sänk. Max ~5 s/km per vecka och repslängd.</li>
     <li>Högst två kvalitetsinslag i veckan – ett långpass med fart, MP eller TSM-tusingar räknas som ett.</li>
     <li>Lugna pass på snitt ~135–138, långpass lugnt ≲142–145. Farten får bli vad den blir.</li>
-    <li>Vilovecka var 3:e–4:e vecka: volym −20–25 %, kortare långpass, ett kort tröskelpass. Inget fusk.</li>
+    <li>Vilovecka var fjärde vecka (3 uppbyggnad + 1 vila): volym −20–25 %, kortare långpass, ett kort tröskelpass. Tidigare om vilopuls ≥50 eller HRV &lt;50 två morgnar, hälsena ≥1 eller "tung vecka men passen ska in". Inget fusk.</li>
     <li>Tröskelvolymen växer (30 → 40 min/pass) och MP-delarna i långpassen är huvudsaken från fas C – inte toppfarten.</li>
     <li>Hälsenan först: styrka 2×/v, tåhäv dagligen, långpassen ökar högst 1–2 km i taget.</li>
     <li>Loppdag: första halvan 4:15–4:16, puls ≲155 första 10–15 km, farthållaren som stöd – egen klocka styr.</li>
@@ -2099,17 +2099,17 @@ const hannoverWeeks = [
   {v:'v.52', start:'2026-12-21', dates:'21–27 dec', fas:'A · vila', km:'50–55', lp:'16–18 lugnt', q:'1 kort tröskel', done:'56,9 km ✓ – VO2max 55,3', rest:true},
   {v:'v.53', start:'2026-12-28', dates:'28 dec–3 jan', fas:'B', km:'72–75', lp:'TSM 24 lätt', q:'4×10 (volym) + 10×3 @4:00→3:52 (fart)', done:''},
   {v:'v.1', start:'2027-01-04', dates:'4–10 jan', fas:'B', km:'~74', lp:'TSM 24 (inkl. 18×1 @4:10 → lugnt eller få tusingar @4:15)', q:'2 trösklar – eller 1 om tusingarna körs', done:''},
-  {v:'v.2', start:'2027-01-11', dates:'11–17 jan', fas:'B · vila', km:'~58', lp:'20 lugnt (TSM 25 kortas)', q:'1 kort tröskel, inget hårt dagen före arbetsprovet 13/1', done:'Arbetsprov 13/1', rest:true},
-  {v:'v.3', start:'2027-01-18', dates:'18–24 jan', fas:'B', km:'~76', lp:'TSM 26, progressivt slut', q:'2 trösklar (40 min i zonen)', done:'Kontroll: tröskel 4:00–4:05 ≤155'},
-  {v:'v.4', start:'2027-01-25', dates:'25–31 jan', fas:'C', km:'~78', lp:'TSM 26–28 med fartökning = första MP-inslaget', q:'1 tröskel + MP', done:''},
-  {v:'v.5', start:'2027-02-01', dates:'1–7 feb', fas:'C · vila', km:'~62', lp:'22 lugnt', q:'1 kort tröskel', done:'', rest:true},
-  {v:'v.6', start:'2027-02-08', dates:'8–14 feb', fas:'C', km:'~78', lp:'28 med 8 km MP på slutet (solo)', q:'1–2 trösklar', done:''},
-  {v:'v.7', start:'2027-02-15', dates:'15–21 feb', fas:'C', km:'~80', lp:'TSM 26–30 inkl. 20×1 @4:12–4:15 (≈10–12 km MP)', q:'1 tröskel', done:'Kontroll: 10–12 km @4:15 ≤150'},
-  {v:'v.8', start:'2027-02-22', dates:'22–28 feb', fas:'C · vila', km:'~45 + skidor', lp:'Kort eller inget', q:'Inget kvalpass – skidresa', done:'Skidresa', rest:true},
+  {v:'v.2', start:'2027-01-11', dates:'11–17 jan', fas:'B', km:'~76', lp:'TSM 25 lätt, progressivt slut', q:'2 trösklar – inget hårt tis (arbetsprov ons 13/1)', done:'Arbetsprov 13/1'},
+  {v:'v.3', start:'2027-01-18', dates:'18–24 jan', fas:'B · vila', km:'~58', lp:'20 lugnt (TSM 26 kortas)', q:'1 kort tröskel', done:'', rest:true},
+  {v:'v.4', start:'2027-01-25', dates:'25–31 jan', fas:'C', km:'~76', lp:'TSM 26 med fartökning = första MP-inslaget', q:'1 tröskel + MP', done:'Kontroll: tröskel 4:00–4:05 ≤155'},
+  {v:'v.5', start:'2027-02-01', dates:'1–7 feb', fas:'C', km:'~78', lp:'TSM 27, progressivt slut', q:'2 trösklar', done:''},
+  {v:'v.6', start:'2027-02-08', dates:'8–14 feb', fas:'C', km:'~80', lp:'28 med 8 km MP på slutet (solo)', q:'1 tröskel', done:''},
+  {v:'v.7', start:'2027-02-15', dates:'15–21 feb', fas:'C', km:'~82', lp:'TSM 26–30 inkl. 20×1 @4:12–4:15 (≈10–12 km MP)', q:'1 tröskel', done:'Kontroll: 10–12 km @4:15 ≤150'},
+  {v:'v.8', start:'2027-02-22', dates:'22–28 feb', fas:'C · vila', km:'~45 + skidor (utan resa ~60)', lp:'Skidresa: kort/inget. Utan resa: 20–22 lugnt', q:'Skidresa: inget kvalpass. Utan resa: 1 kort tröskel', done:'Vilovecka oavsett om skidresan blir av', rest:true},
   {v:'v.9', start:'2027-03-01', dates:'1–7 mar', fas:'C', km:'~80', lp:'30–32 med 14 km MP', q:'1 tröskel', done:''},
   {v:'v.10', start:'2027-03-08', dates:'8–14 mar', fas:'C', km:'~70', lp:'Formtest: halvmara eller 25 km', q:'Testet ersätter kvalitet', done:'Avgör loppfarten'},
   {v:'v.11', start:'2027-03-15', dates:'15–21 mar', fas:'D', km:'~82', lp:'32–34 med 16–18 km MP', q:'1 tröskel', done:''},
-  {v:'v.12', start:'2027-03-22', dates:'22–28 mar', fas:'D', km:'~78', lp:'28 med 10 km MP', q:'1 tröskel', done:''},
+  {v:'v.12', start:'2027-03-22', dates:'22–28 mar', fas:'D', km:'~76', lp:'28 med 10 km MP', q:'1 tröskel', done:'Lättare toppvecka'},
   {v:'v.13', start:'2027-03-29', dates:'29 mar–4 apr', fas:'E · taper', km:'~62', lp:'22 med 8 km MP', q:'Korta MP-inslag, behåll fart', done:''},
   {v:'v.14', start:'2027-04-05', dates:'5–11 apr', fas:'E · lopp', km:'~40 + lopp', lp:'🏁 Hannover maraton sön 11 apr', q:'Korta MP-inslag tis/tors', done:'Mål: under 3:00'},
 ];
